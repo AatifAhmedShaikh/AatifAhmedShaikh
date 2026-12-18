@@ -1,13 +1,24 @@
-nah id win
-
----
-
-building things in mumbai. mostly products i wanted to exist:
-
-- **dayflow** — a planner that schedules your life around the fixed stuff
-- **tabsy** — split expenses without the awkward group chat maths
-- **bunky buddy** — does the attendance maths so you know exactly when you can skip
-
-`typescript` · `react` · `next.js` · `python` · `supabase` · `aws` · `power bi`
-
-csbs @ nmims. open to interesting problems.
+```text
+--------:::::::::::-==--:::::::::::::-   aatif@shaikh ---------------------------
+----::::::::::=+++*#####+-....::::::::   OS: ................... Mumbai, India
+--::::::::::+####*########+-     ..:::   Uptime: ............... CSBS @ NMIMS '29
+::::::::..:*###*#**#*+###*##+-      ..   Host: ................. builder of things
+::::::..:-*#######**= =######*-          Kernel: ............... nah id win
+:::::.. :*###***+= :*%+ =*####=          IDE: .................. VS Code
+:::...  :###*-  *@@@@@@@#: +##:
+:....   -*###=:-- #@@+::====#*           Languages.Programming: .. TypeScript, Python, Java, C++
+...      -##+-::   @%=  :-*-#:           Languages.Computer: ..... React, Next.js, SQL, HTML, CSS
+..        =#:=*#%:-@@@@@@@%              Languages.Real: ......... English, Hindi, Urdu
+..         += +%+- %#@@@@@%%
+..          == =-  +%@@@@%=              Building: ............... DayFlow, Tabsy, Bunky Buddy
+..           ++   :==+*%#+               Stack: .................. Supabase, AWS, Power BI, Docker
+...         :+*+ -*%@%*++                Hobbies.Software: ....... shipping side projects at 2am
+:...       =#++++- :=+*@*=               Hobbies.Hardware: ....... networking, CCNA, homelab dreams
+::..    :-+##*+++=- +%@@=#*-
+:..:-=+*#####+ :--*%@@@#=####*=-:        Contact --------------------------------
+==*########### -#%#%@@#=#########*+-:.   Email: .................. aatifahmedsheikh@gmail.com
+##############* =@@@@*-######**######*   LinkedIn: ............... aatif-shaikh-52a9bb276
+#################:@%:##*******##*#####   GitHub: ................. AatifAhmedShaikh
+#***##############**##*******##**#####
+#**###########*###*##*************###*
+```
