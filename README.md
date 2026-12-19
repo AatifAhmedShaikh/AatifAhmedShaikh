@@ -17,10 +17,10 @@
 ::..    :-+##*+++=- +%@@=#*-
 :..:-=+*#####+ :--*%@@@#=####*=-:        Contact --------------------------------
 ==*########### -#%#%@@#=#########*+-:.   Email: .................. aatifahmedsheikh@gmail.com
-##############* =@@@@*-######**######*   LinkedIn: ............... aatif-shaikh-52a9bb276
+##############* =@@@@*-######**######*   LinkedIn: ............... aatifahmedshaikh
 #################:@%:##*******##*#####   GitHub: ................. AatifAhmedShaikh
 #***##############**##*******##**#####
 #**###########*###*##*************###*
 ```
 
-[dayflow](https://trydayflow.vercel.app) · [tabsy](https://tabsy-rouge.vercel.app) · [bunky buddy](https://bunky-buddy.lovable.app/) · [linkedin](https://in.linkedin.com/in/aatif-shaikh-52a9bb276)
+[dayflow](https://trydayflow.vercel.app) · [tabsy](https://tabsy-rouge.vercel.app) · [bunky buddy](https://bunky-buddy.lovable.app/) · [linkedin](https://www.linkedin.com/in/aatifahmedshaikh)
